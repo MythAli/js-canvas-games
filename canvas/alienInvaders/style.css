@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+#top-side {
+    padding: 2%;
+}
+
+.game {
+    display:flex;
+}
+
+#left-side {
+    flex-basis: 30%;
+}
+
+canvas {
+    flex-basis: 40%;
+    border: 1px solid black;
+}
+
+#right-side {
+    flex-basis: 30%;
+}
